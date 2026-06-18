@@ -1,0 +1,8 @@
+flask>=3.0
+flask-cors>=4.0
+flask-socketio>=5.3
+pyserial>=3.5
+pyvisa>=1.14
+pyvisa-py>=0.7        # pure-Python VISA backend (no NI-VISA needed)
+numpy>=1.26
+eventlet>=0.35        # async mode for flask-socketio
